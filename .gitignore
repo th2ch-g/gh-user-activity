@@ -1,0 +1,11 @@
+/gh-user-activity
+/gh-user-activity.exe
+/dist/
+*.test
+*.out
+*.coverprofile
+coverage.*
+go.work
+go.work.sum
+.env
+.DS_Store
